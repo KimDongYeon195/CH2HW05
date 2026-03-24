@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "ShooterX",
+			"Path": "..\\Source\\ShooterX.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "ShooterXEditor",
+			"Path": "..\\Source\\ShooterXEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

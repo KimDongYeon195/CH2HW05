@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\Gitstudy005\\CH2HW05\\Source\\ShooterX\\ShooterX.Build.cs",
+		"C:\\Gitstudy005\\CH2HW05\\Source\\ShooterX.Target.cs",
+		"C:\\Gitstudy005\\CH2HW05\\Source\\ShooterXEditor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}
